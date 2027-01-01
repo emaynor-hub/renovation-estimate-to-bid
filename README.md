@@ -2,9 +2,11 @@
 
 **Work in progress · January 1, 2027**
 
-A walk-through checklist and human-reviewed process that turns a contractor’s field estimate into a bid.
+I thought the hardest part would be transcribing a contractor’s field notes. Then I read two of his bids and realized my design would reject both.
 
-The owner of a small contracting business wanted to capture renovation work on site without learning new software. I started with a voice recording design. After reviewing how the owner estimates jobs and trying several paper forms, I built a four-page checklist the owner preferred. We produced a first bid for the business to use.
+The owner wanted to estimate on site without learning new software. After several rounds of feedback, he chose a four-page paper checklist. We produced a first bid for the business to use.
+
+[Compare the field notes with the resulting draft](field-trial.md) · [Review the design choices](decisions.md)
 
 ## The pricing assumption that changed the design
 
@@ -49,4 +51,4 @@ Use the checklist on additional jobs. Record preparation time, clarification que
 
 Part of [Ethan Maynor's portfolio](https://github.com/emaynor-hub) in AI workflow automation and business process improvement.
 
-[Sales Intelligence](https://github.com/emaynor-hub/ats-sales-intelligence) · [AI-Assisted Software Delivery](https://github.com/emaynor-hub/ai-assisted-software-delivery) · [Career & Résumé Studio](https://github.com/emaynor-hub/career-resume-studio)
+[Sales Intelligence](https://github.com/emaynor-hub/sales-intelligence) · [AI-Assisted Software Delivery](https://github.com/emaynor-hub/ai-assisted-software-delivery) · [Career & Résumé Studio](https://github.com/emaynor-hub/career-resume-studio)
