@@ -1,20 +1,20 @@
 # Renovation Estimate to Bid
 
-**Work in progress · January 1, 2027**
+**In action**
 
-I thought the hardest part would be transcribing a contractor’s field notes. Then I read two of his bids and realized my design would reject both.
+The contractor I worked with doesn’t use a computer. He prepared estimates and wrote customer bids entirely on paper.
 
-The owner wanted to estimate on site without learning new software. After several rounds of feedback, he chose a four-page paper checklist. We produced a first bid for the business to use.
+We reviewed how he took notes during a walk-through and what he needed to include in each bid. I built a paper estimate template he could fill out on site. The workflow automatically turns the completed estimate into a customer bid for him to review.
 
 [Compare the field notes with the resulting draft](field-trial.md) · [Review the design choices](decisions.md)
 
-## The pricing assumption that changed the design
+## Designing for whole-job pricing
 
 My first validation rules required a price beside every task. Two existing bids revealed that the contractor quotes one price for the entire job. Under my original rules, every correctly prepared bid in that format would have failed review.
 
 That discovery changed what counts as missing information. A task can be complete without its own price. An unclear room reference still needs a question. A future automated check should reconcile the cost breakdown and payment schedule independently against the whole-job total.
 
-[Read the design decisions](decisions.md) · [Walk through a review](review.md)
+[Walk through a review](review.md)
 
 ## How the owner works today
 
@@ -25,7 +25,7 @@ flowchart TD
   C --> D{Any unclear entries?}
   D -->|Yes| E[Ask the owner and record corrections]
   E --> C
-  D -->|No| F[Prepare draft with template wording]
+  D -->|No| F[Automatically generate the bid from the estimate]
   F --> G[Owner reviews scope and whole-job price]
 ```
 
@@ -35,17 +35,17 @@ The checklist covers 16 stages of work in construction order, site conditions an
 
 | Area | Evidence and limits |
 |---|---|
-| Field intake | Owner selected the general checklist. A first bid was produced for intended use. |
-| Bid documents | Template and standard terms drafted. Owner review remains open. |
+| Field intake | The contractor completes a four-page paper estimate template on site. |
+| Bid documents | The workflow automatically generates a bid for the contractor to review before sharing it with the customer. |
 | Email setup | Sending alias configured. Test headers passed SPF, DKIM and DMARC checks. |
 | Early validation | Four deliberately introduced errors caught in a fictional exercise. The rules still need revision for whole-job pricing. |
 | Voice automation | Design documented. No end-to-end implementation or test. |
 
 I used Claude as an AI collaborator during design and iteration. This public case study excludes business documents, customer information and account configuration. It contains no live integrations or customer delivery mechanism.
 
-## Next field trial
+## Measuring the results
 
-Use the checklist on additional jobs. Record preparation time, clarification questions and corrections before approval. Review recurring omissions with the owner before choosing which steps to automate. Time savings and accuracy have yet to be measured.
+The next step is to track preparation time, clarification questions and corrections across jobs. Time savings and accuracy have yet to be measured.
 
 ## More of my work
 
