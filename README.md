@@ -44,3 +44,9 @@ I used Claude as an AI collaborator during design and iteration. This public cas
 ## Next field trial
 
 Use the checklist on additional jobs. Record preparation time, clarification questions and corrections before approval. Review recurring omissions with the owner before choosing which steps to automate. Time savings and accuracy have yet to be measured.
+
+## More of my work
+
+Part of [Ethan Maynor's portfolio](https://github.com/emaynor-hub) in AI workflow automation and business process improvement.
+
+[ATS Sales Intelligence](https://github.com/emaynor-hub/ats-sales-intelligence) · [AI-Assisted Software Delivery](https://github.com/emaynor-hub/ai-assisted-software-delivery) · [Career & Résumé Studio](https://github.com/emaynor-hub/career-resume-studio)
