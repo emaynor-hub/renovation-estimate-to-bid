@@ -8,7 +8,7 @@ I reviewed how he recorded the scope of work, priced jobs and described the work
 
 Once the checklist is scanned, the workflow automatically turns it into a bid for him to review and approve before sharing it with the customer.
 
-[Compare the field notes with the resulting draft](field-trial.md) · [Review the design choices](decisions.md)
+[See a fictional example of field notes and a draft bid.](field-trial.md) · [Review the design choices](decisions.md)
 
 ## Designing for whole-job pricing
 
