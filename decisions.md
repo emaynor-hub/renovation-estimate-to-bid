@@ -6,20 +6,14 @@ A two-page fixed list left too little flexibility for general contracting. Open 
 
 The general form combines numbered rooms with construction stages. The owner can circle multiple rooms once for shared work. During drafting, the reviewer expands those references into names and sets aside anything illegible. Only the owner can resolve an ambiguous mark.
 
-## What should software be allowed to decide?
+## Why use a checklist?
 
-The original voice proposal separated responsibilities across five stages. These remain design notes.
+The contractor wanted to keep working on paper without using electronic devices on site. His handwritten bids described the work in paragraphs. I moved recurring tasks into checkboxes and gave dollar amounts dedicated spaces. Short notes cover exceptions. This design limits how much handwriting needs to be interpreted when the scanned estimate becomes a bid.
 
-| Stage | Proposed responsibility |
-|---|---|
-| Capture | Copy a phone recording from a limited-access Drive folder to a private archive and log the copy. |
-| Transcribe | Isolate transcription behind one replaceable function. |
-| Extract | Return structured JSON with a verbatim source excerpt for each item. Leave absent values empty. |
-| Validate | Check source excerpts in code, calculate totals separately and block unresolved exceptions. |
-| Review | Share a draft only with the designated reviewer. Accept revisions in an authenticated system-started thread and preserve prior versions. |
+## What needs contractor review?
 
-An excerpt can exist in a transcript while the extracted action is wrong. For example, “leave the trim” contains the word “trim” but gives no authority to replace it. The reviewer still needs to compare the action with its source.
+The workflow automatically generates a bid from the scanned checklist. The contractor checks that the draft reflects his intent. For example, “leave the trim” means the trim stays in place. Listing trim replacement would change the scope of work.
 
 ## What remains open?
 
-Confirm the final wording and applicable bid requirements with the owner. Decide whether a photographed checklist warrants automated extraction after more field trials. If automation proceeds, replace the line-price requirement and repeat the validation exercises against the new pricing model. Keep customer contact outside the initial automated workflow.
+Confirm the final wording and applicable bid requirements with the owner. The proposed whole-job validation rules still need to replace the earlier per-task price requirement and be tested. Customer delivery remains outside the automated workflow.
