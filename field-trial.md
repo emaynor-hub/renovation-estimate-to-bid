@@ -35,4 +35,4 @@ Internal breakdown in this example is $250 materials + $650 labor + $200 profit 
 | Model quotes “paint ceiling” | Reject unsupported source text |
 | Model adds trim painting | Reject work contradicted by the note |
 
-These illustrative checks describe a proposed whole-job model. The earlier voice design required prices for each work item. Neither an automated field intake nor customer delivery is demonstrated here.
+The current workflow automatically converts a scanned paper checklist into a bid for contractor review. The whole-job validation checks above are proposed and have not been implemented.
