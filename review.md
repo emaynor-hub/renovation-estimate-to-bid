@@ -15,7 +15,7 @@ If the owner confirms the hall, record that correction and limit trim replacemen
 
 ## Validation evidence
 
-The original synthetic bathroom exercise produced the expected totals for valid input. It caught an incorrect spoken total, a wrong labor figure, a fabricated quotation and an invented work item. These results cover the early rules only.
+The original synthetic bathroom exercise produced the expected totals for valid input. It caught an incorrect total, a wrong labor figure, a fabricated quotation and an invented work item. These results cover the early rules only.
 
 ## Proposed checks for the next version
 
