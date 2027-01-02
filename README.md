@@ -2,9 +2,11 @@
 
 **In action**
 
-The contractor I worked with doesn’t use a computer. He prepared estimates and wrote customer bids entirely on paper.
+The contractor I worked with prefers to keep electronic devices off the job site. He prepared estimates on paper and wrote each customer bid by hand in paragraphs.
 
-We reviewed how he took notes during a walk-through and what he needed to include in each bid. I built a paper estimate template he could fill out on site. The workflow automatically turns the completed estimate into a customer bid for him to review.
+I reviewed how he recorded the scope of work, priced jobs and described the work to customers. Then I built a paper checklist that follows the order of construction. On site, he checks boxes, enters dollar amounts and adds short notes for anything unusual. The goal was to limit how much handwriting the workflow has to interpret and reduce the risk of transcription errors.
+
+Once the checklist is scanned, the workflow automatically turns it into a bid for him to review and approve before sharing it with the customer.
 
 [Compare the field notes with the resulting draft](field-trial.md) · [Review the design choices](decisions.md)
 
@@ -16,18 +18,12 @@ That discovery changed what counts as missing information. A task can be complet
 
 [Walk through a review](review.md)
 
-## How the owner works today
+## How the workflow runs
 
-```mermaid
-flowchart TD
-  A[Number rooms during the walk-through] --> B[Record work and site conditions on paper]
-  B --> C[Translate circled numbers to room names]
-  C --> D{Any unclear entries?}
-  D -->|Yes| E[Ask the owner and record corrections]
-  E --> C
-  D -->|No| F[Automatically generate the bid from the estimate]
-  F --> G[Owner reviews scope and whole-job price]
-```
+1. **Estimate on site.** The contractor marks the rooms, work items and site conditions on the paper checklist and records the pricing.
+2. **Scan the estimate.** The completed checklist is scanned for processing.
+3. **Generate the bid.** The workflow automatically turns the selections, amounts and notes into a formatted bid.
+4. **Review and approve.** The contractor checks the scope and whole-job price and resolves any unclear entries before sharing the bid.
 
 The checklist covers 16 stages of work in construction order, site conditions and 12 costs that are easy to overlook. Repeated terms such as hidden damage and change orders belong in the bid template, leaving room on the form for job-specific observations.
 
@@ -39,13 +35,12 @@ The checklist covers 16 stages of work in construction order, site conditions an
 | Bid documents | The workflow automatically generates a bid for the contractor to review before sharing it with the customer. |
 | Email setup | Sending alias configured. Test headers passed SPF, DKIM and DMARC checks. |
 | Early validation | Four deliberately introduced errors caught in a fictional exercise. The rules still need revision for whole-job pricing. |
-| Voice automation | Design documented. No end-to-end implementation or test. |
 
 I used Claude as an AI collaborator during design and iteration. This public case study excludes business documents, customer information and account configuration. It contains no live integrations or customer delivery mechanism.
 
 ## Measuring the results
 
-The next step is to track preparation time, clarification questions and corrections across jobs. Time savings and accuracy have yet to be measured.
+The workflow is in use. Time savings and accuracy improvements have not been measured. Future evaluation will focus on preparation time, clarification requests and corrections before approval.
 
 ## More of my work
 
